@@ -27,4 +27,8 @@
 ![Create Spring Booot maven project](https://github.com/earthchem/sesar-rest-api/blob/gh-pages/images/SpringBootInitializr3.png)
 
 
+### Set up development on Spring Tool Suite
+1. Import the above maven project into STS
+1. Move all model classes from JPA project into Spring Boot Maven project src/main/java directory.
+1. Refactor model into org.earthchem.sesarrestapi package.
 
