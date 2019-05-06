@@ -13,4 +13,10 @@
 ![Enter Database Credentials](https://github.com/earthchem/sesar-rest-api/blob/gh-pages/images/CreateJPAProject7.png)
 1. Select table names for which java model codes will be created
 ![Select table names](https://github.com/earthchem/sesar-rest-api/blob/gh-pages/images/CreateJPAProject8.png)
-![Select table names](https://github.com/earthchem/sesar-rest-api/blob/gh-pages/images/CreateJPAProject9.png)
+1. At this point, all model files should be created.
+
+1. Convert the project to be a maven project
+
+![Convert the project to maven project](https://github.com/earthchem/sesar-rest-api/blob/gh-pages/images/ConvertToMavenProject1.png)
+
+![Convert the project to maven project](https://github.com/earthchem/sesar-rest-api/blob/gh-pages/images/ConvertToMavenProject2.png)
