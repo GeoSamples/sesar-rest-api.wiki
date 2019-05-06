@@ -33,7 +33,9 @@
 1. Refactor model into org.earthchem.sesarrestapi package.
 
 ### Set up application.properties file
+
     ```
+
     spring.datasource.url= jdbc:postgresql://com.example:5432/test
     spring.datasource.username=ccc
     spring.datasource.password=ccc
@@ -55,4 +57,5 @@
 
     spring.security.user.name=xxx
     spring.security.user.password=xxx
+    
     ```
