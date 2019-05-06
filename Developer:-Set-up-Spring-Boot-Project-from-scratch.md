@@ -15,8 +15,16 @@
 ![Select table names](https://github.com/earthchem/sesar-rest-api/blob/gh-pages/images/CreateJPAProject8.png)
 1. At this point, all model files should be created.
 
-1. Convert the project to be a maven project
-
+* Use Spring Boot Initializr to create a maven project
+   * https://start.spring.io/
+     DevTools, Jersey, Security, JPA, PostgresSQL packages are selected.
 ![Convert the project to maven project](https://github.com/earthchem/sesar-rest-api/blob/gh-pages/images/ConvertToMavenProject1.png)
 
-![Convert the project to maven project](https://github.com/earthchem/sesar-rest-api/blob/gh-pages/images/ConvertToMavenProject2.png)
+![Create Spring Booot maven project](https://github.com/earthchem/sesar-rest-api/blob/gh-pages/images/SpringBootInitializr1.png)
+
+![Create Spring Booot maven project](https://github.com/earthchem/sesar-rest-api/blob/gh-pages/images/SpringBootInitializr2.png)
+
+![Create Spring Booot maven project](https://github.com/earthchem/sesar-rest-api/blob/gh-pages/images/SpringBootInitializr3.png)
+
+
+
