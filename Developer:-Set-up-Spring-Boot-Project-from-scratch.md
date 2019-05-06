@@ -12,4 +12,5 @@
 1. Enter Database Credentials
 ![Enter Database Credentials](https://github.com/earthchem/sesar-rest-api/blob/gh-pages/images/CreateJPAProject7.png)
 1. Select table names for which java model codes will be created
+![Select table names](https://github.com/earthchem/sesar-rest-api/blob/gh-pages/images/CreateJPAProject8.png)
 ![Select table names](https://github.com/earthchem/sesar-rest-api/blob/gh-pages/images/CreateJPAProject9.png)
