@@ -32,3 +32,27 @@
 1. Move all model classes from JPA project into Spring Boot Maven project src/main/java directory.
 1. Refactor model into org.earthchem.sesarrestapi package.
 
+### Set up application.properties file
+    ```
+    spring.datasource.url= jdbc:postgresql://com.example:5432/test
+    spring.datasource.username=ccc
+    spring.datasource.password=ccc
+    spring.jpa.hibernate.ddl-auto=validate
+    spring.jpa.properties.hibernate.jdbc.lob.non_contextual_creation=true
+    spring.jpa.properties.hibernate.enable_lazy_load_no_trans=true
+
+    #Turn Statistics on
+    spring.jpa.properties.hibernate.generate_statistics=true
+
+    #logging.level.org.hibernate.stat=debug
+    logging.level.org.hibernate=debug
+    logging.level.org.springframework=debug
+
+    # Show all queries
+    spring.jpa.show-sql=true
+    spring.jpa.properties.hibernate.format_sql=true
+    logging.level.org.hibernate.type=trace
+
+    spring.security.user.name=xxx
+    spring.security.user.password=xxx
+    ```
