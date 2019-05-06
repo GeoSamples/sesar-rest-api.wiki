@@ -1,4 +1,4 @@
-#### Create Java JPA model classes
+### Create Java JPA model classes
 * Spring Boot Suite Tool does not include JPA tool. Eclipse Neon is used to create the Java model classes from database.
 
 1. Create a new JPA project.
@@ -15,7 +15,7 @@
 ![Select table names](https://github.com/earthchem/sesar-rest-api/blob/gh-pages/images/CreateJPAProject8.png)
 1. At this point, all model files should be created.
 
-* Use Spring Boot Initializr to create a maven project
+### Use Spring Boot Initializr to create a maven project
    * https://start.spring.io/
      DevTools, Jersey, Security, JPA, PostgresSQL packages are selected.
 ![Convert the project to maven project](https://github.com/earthchem/sesar-rest-api/blob/gh-pages/images/ConvertToMavenProject1.png)
