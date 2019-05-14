@@ -59,3 +59,5 @@
     spring.security.user.password=xxx
     
     ```
+#### Run the application
+![Run Spring Boot App](https://github.com/earthchem/sesar-rest-api/blob/gh-pages/images/runSpringBootApp.png)
