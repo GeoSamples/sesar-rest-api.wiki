@@ -1,0 +1,40 @@
+### Build and Deploy as standalone package
+* Build the package
+
+### Build and Deploy as container
+* Build the docker image
+ 
+  The docker container named as 'earthchemrepo/sesar-rest-api:version_num' will be created.
+* Register the docker image
+  Docker login to earthchemrepo Docker Hub repository and upload the image as below.
+  ~~~  
+  docker push  earthchemrepo/sesar-rest-api:0.0.2
+  ~~~
+* Deploy the docker image as container
+  * Login to your Docker Engine Server and do the following
+  ~~~
+  docker login
+  ~~~
+  * Retrieve the docker image.
+  ~~~
+  docker pull earthchemrepo/sesar-rest-api:version_num
+  ~~~
+  * Create a docker-compose file as following and name it as 'docker-compose.sesar-api.yml'
+  ~~~
+  version: '3'
+  services:
+    sesar:
+      image: earthchemrepo/sesar-rest-api:0.0.2
+      container_name: sesar_api_0.0.2
+      ports:
+       - "8080:8080"
+      volumes:
+       - $PWD:/tmp
+  ~~~
+  The container will run on port 8081 and it binds to internal container port 8080.
+  * Run the following command
+  ~~~
+  docker-compose -f docker-compose.sesar-api.yml up
+  ~~~
+### Check the swagger documentation for the REST API below.
+  * http://yourdomain:8080/swagger-ui.html
