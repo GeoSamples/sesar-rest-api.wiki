@@ -8,7 +8,7 @@
 * Register the docker image
   Docker login to earthchemrepo Docker Hub repository and upload the image as below.
   ~~~  
-  docker push  earthchemrepo/sesar-rest-api:0.0.2
+  docker push  earthchemrepo/sesar-rest-api:0.0.2 
   ~~~
 * Deploy the docker image as container
   * Login to your Docker Engine Server and do the following
@@ -34,7 +34,7 @@
   The container will run on port 8081 and it binds to internal container port 8080.
   * Run the following command
   ~~~
-  docker-compose -f docker-compose.sesar-api.yml up
+  docker-compose -f docker-compose.sesar-api.yml up &
   ~~~
 ### Check the swagger documentation for the REST API below.
   * http://yourdomain:8080/swagger-ui.html
