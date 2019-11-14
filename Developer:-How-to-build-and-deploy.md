@@ -1,6 +1,9 @@
 ### Build and Deploy as standalone package
 * Build the package
-
+```
+  cd your-package-source-dir   (where pom.xml located)
+  mvn build
+```
 ### Build and Deploy as Docker container
 * Build the docker image
  
