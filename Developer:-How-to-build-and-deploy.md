@@ -4,6 +4,11 @@
   cd your-package-source-dir   (where pom.xml located)
   mvn build
 ```
+* Deploy the package to Tomcat
+```
+  cp your-build-package.jar to $TomcatHome/webapps
+  restart tomcat when needed
+```
 ### Build and Deploy as Docker container
 * Build the docker image
  
