@@ -1,7 +1,7 @@
 ### Build and Deploy as standalone package
 * Build the package
 ```
-  cd your-package-source-dir   (where pom.xml located)
+  cd your-package-source-dir   (where top pom.xml located)
   mvn build
 ```
 * Deploy the package to Tomcat
