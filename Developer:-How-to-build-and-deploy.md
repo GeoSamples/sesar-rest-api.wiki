@@ -1,7 +1,7 @@
 ### Build and Deploy as standalone package
 * Build the package
 
-### Build and Deploy as container
+### Build and Deploy as Docker container
 * Build the docker image
  
   The docker container named as 'earthchemrepo/sesar-rest-api:version_num' will be created.
