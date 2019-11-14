@@ -2,7 +2,7 @@
 * Build the package
 ```
   cd your-package-source-dir   (where top pom.xml located)
-  mvn build
+  mvn package
 ```
 * Deploy the package to Tomcat
 ```
