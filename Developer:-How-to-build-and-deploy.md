@@ -31,7 +31,7 @@
       volumes:
        - $PWD:/tmp
   ~~~
-  The container will run on port 8081 and it binds to internal container port 8080.
+  The container will run on port 8080 and it binds to internal container port 8080.
   * Run the following command
   ~~~
   docker-compose -f docker-compose.sesar-api.yml up &
