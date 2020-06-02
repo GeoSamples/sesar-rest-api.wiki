@@ -1,3 +1,6 @@
+### Sample Profile JSON schema
+* XML schema to JSON schema Online tool: https://www.freeformatter.com/xsd-generator.html
+  * JSON schema converted from 4.0 XML Schema
 ### Google schema.org documentations:
 
 * [Google schema.org](https://schema.org): 
