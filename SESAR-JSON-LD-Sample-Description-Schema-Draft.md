@@ -1,6 +1,9 @@
 ### Google schema.org documentations:
 
-* [Google sampleType](https://schema.org/sampleType): https://schema.org/sampleType
+* [Google schema.org](https://schema.org): 
+* Google test tool: https://search.google.com/structured-data/testing-tool/u/0/ 
+  * The sampleType is not physical sample type but codeSampleType https://schema.org/sampleType
+
 ### List of Terms and Properties
 
 * context
