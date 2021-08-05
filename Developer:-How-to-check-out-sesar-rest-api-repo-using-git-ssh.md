@@ -1,4 +1,7 @@
-Github Document link. https://docs.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh
+For The detail documentation, please refer to Github Document link. https://docs.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh. The following are all exercised on a MacBook Pro terminal.
+
+MacBook Pro version: macOS Big Sur, version 11.5.1
+
 #### Check existing SSH keys
 ```
 ls -al ~/.ssh
@@ -25,7 +28,22 @@ $ eval "$(ssh-agent -s)"
 Agent pid 4459
 ```
 --- The number '4459' displayed on the screen is the process id of the process ssh-agent
+#### Check to see if ~/.ssh/config file exists, if not create one
+```
+ls ~/.ssh/config
+touch ~/.ssh/config
+then add the following to the ~/.ssh/config file
+Host *
+  AddKeysToAgent yes
+  UseKeychain yes
+  IdentityFile ~/.ssh/id_ed25519
+```
 #### Add SSH keys to SSH agent
 ```
-ssh-add ~/.ssh/id_ed25519
+ssh-add -K ~/.ssh/id_ed25519
+
+-K means to add key to Mac Keychain
 ```
+#### Add the SSH key to your Github account. 
+See details Github doc link: https://docs.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account
+
