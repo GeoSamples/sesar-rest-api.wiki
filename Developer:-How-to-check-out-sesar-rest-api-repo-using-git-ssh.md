@@ -47,3 +47,21 @@ ssh-add -K ~/.ssh/id_ed25519
 #### Add the SSH key to your Github account. 
 See details Github doc link: https://docs.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account
 
+##### Copy the SSH public key to your clipboard
+```
+pbcopy < ~/.ssh/id_ed25519.pub
+# Copies the contents of the id_ed25519.pub file to your clipboard
+```
+##### Copy the key to Github account
+From login head icon-->Settings-->SSH and GPG keys-->New SSH key or Add SSH key
+```
+title: enter a name for your key
+Key: Paste the key from clipboard to the empty box
+```
+#### Test the key
+```
+ssh -T git@github.com
+#Hi your_github_name! You've successfully authenticated, but GitHub does not provide shell access.
+Make sure the above message contains your Github login name.
+```
+
