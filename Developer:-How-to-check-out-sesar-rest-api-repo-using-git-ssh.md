@@ -64,4 +64,7 @@ ssh -T git@github.com
 #Hi your_github_name! You've successfully authenticated, but GitHub does not provide shell access.
 Make sure the above message contains your Github login name. Read more here. https://docs.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh/testing-your-ssh-connection
 ```
-
+#### Check out sesar-rest-api repo
+```
+git clone git@github.com:earthchem/sesar-rest-api.git
+```
