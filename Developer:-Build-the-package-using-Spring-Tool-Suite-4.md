@@ -42,3 +42,7 @@ Refresh the 'sesar-rest-api' project in 'Package Explorer'. You will see the app
 Click 'maven install' to build the whole package including the container. See the image below.
 
 ![maven install](https://github.com/earthchem/sesar-rest-api/blob/master/images/maven-install.png)
+
+From the console window, you will see it built successfully.
+
+![build success](https://github.com/earthchem/sesar-rest-api/blob/master/images/build-success.png)
