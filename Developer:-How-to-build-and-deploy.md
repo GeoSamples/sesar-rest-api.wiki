@@ -1,12 +1,17 @@
 ### Check out sesar-rest-api source code
 Follow the instruction below to check out the source code.
 * https://github.com/earthchem/sesar-rest-api/wiki/Developer:-How-to-check-out-SESAR-REST-API-repo-using-git-ssh
-### Build and Deploy as standalone package
-* Build the package
+### Build and Deploy as a standalone package
+#### There are two methods to build the package as a standalone package. You can build from command line or Spring Boot Suite
+* Build the package from command line
 ```
   cd your-package-source-dir   (where top pom.xml located)
   mvn package
 ```
+** Build the package using Spring Boot Suite
+
+*** Follow the detail document below.
+
 * Deploy the package to Tomcat
 ```
   cp your-build-package.jar to $TomcatHome/webapps
