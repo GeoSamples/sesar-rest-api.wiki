@@ -20,3 +20,20 @@ It will open up another window below, then click 'Browse' and enter the source c
 Then a project will be created and you can see it in 'Package Explorer'.
 
 ![project-list](https://github.com/earthchem/sesar-rest-api/blob/master/images/dir-list.png)
+
+#### Create application.properties file in src/main/resources. If the 'resources' directory does not exist yet, you need to create it.
+```
+cd src/main/resources;
+vi application.properties 
+---- add the following to this file ----
+spring.datasource.url= jdbc:postgresql://dbserver-name:db-port/db-name
+spring.datasource.username=login
+spring.datasource.password=password
+
+# JPA settings
+spring.jpa.hibernate.ddl-auto=validate
+spring.jpa.properties.hibernate.jdbc.lob.non_contextual_creation=true
+spring.jpa.properties.hibernate.enable_lazy_load_no_trans=true
+
+````
+
