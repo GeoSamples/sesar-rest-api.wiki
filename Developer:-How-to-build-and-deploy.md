@@ -8,9 +8,9 @@ Follow the instruction below to check out the source code.
   cd your-package-source-dir   (where top pom.xml located)
   mvn package
 ```
-** Build the package using Spring Boot Suite
 
-*** Follow the detail document below.
+ * Build the package using Spring Boot Suite
+  * Follow the detail document below
 
 * Deploy the package to Tomcat
 ```
