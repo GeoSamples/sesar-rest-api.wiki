@@ -8,3 +8,7 @@ http://www.digitizedpost.com/spring-tool-suite-ide-download-and-install
 Click File, then click 'Import'
 
 ![Click File, then 'Import'](https://github.com/earthchem/sesar-rest-api/blob/master/images/import-code.png)
+
+It will open up an window below, then click 'Existing Maven Projects'
+
+![click 'Existing Maven Project'](https://github.com/earthchem/sesar-rest-api/blob/master/images/load-maven.png)
