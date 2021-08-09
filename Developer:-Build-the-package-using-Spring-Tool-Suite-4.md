@@ -36,4 +36,5 @@ spring.jpa.properties.hibernate.jdbc.lob.non_contextual_creation=true
 spring.jpa.properties.hibernate.enable_lazy_load_no_trans=true
 
 ````
-
+Refresh the 'sesar-rest-api' project in 'Package Explorer'. You will see the application.properties .
+![application.properties](https://github.com/earthchem/sesar-rest-api/blob/master/images/application-properties.png)
