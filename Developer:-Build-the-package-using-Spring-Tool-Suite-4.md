@@ -13,6 +13,10 @@ It will open up an window below, then click 'Existing Maven Projects'
 
 ![click 'Existing Maven Project'](https://github.com/earthchem/sesar-rest-api/blob/master/images/load-maven.png)
 
+It will open up another window below, then click 'Browse' and enter the source code directory, check the checkbox next to pom.xml file, then click the finish.
+
+![browse the source code.](https://github.com/earthchem/sesar-rest-api/blob/master/images/code-dir-browse.png)
+
 Then a project will be created and you can see it in 'Package Explorer'.
 
 ![project-list](https://github.com/earthchem/sesar-rest-api/blob/master/images/dir-list.png)
