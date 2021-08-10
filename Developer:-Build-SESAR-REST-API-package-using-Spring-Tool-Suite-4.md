@@ -24,11 +24,15 @@ Then a project will be created and you can see it in 'Package Explorer'.
 #### Create application.properties file in src/main/resources. If the 'resources' directory does not exist yet, you need to create it.
 ```
 cd src/main/resources;
-vi application.properties 
----- add the following to this file ----
+vi application.properties
+```
+Add the following to this file
+```
 spring.datasource.url= jdbc:postgresql://dbserver-name:db-port/db-name
 spring.datasource.username=login
 spring.datasource.password=password
+```
+Replace the database information and credentials in the above file.
 
 # JPA settings
 spring.jpa.hibernate.ddl-auto=validate
