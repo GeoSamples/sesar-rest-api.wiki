@@ -19,6 +19,14 @@ cd where_the_sesar_rest_api_source_code_directory
 ls docker-compose.yml  --> make sure this file exists
 docker-compose up
 ```
+### Run it in a standalone tomcat server
 
+assume tomcat is installed on $TOMCAT_DIR
+```
+cd where_the_sesar_rest_api_source_code_directory
+cp sesar-rest-api-0.0.9.war $TOMCAT_DIR/webapps
+cd $TOMCAT_DIR/bin
+./startup.sh
+```
 ## Check the SESAR REST API Swagger Documentation at http://localhost:8080/swagger-ui.html
 
