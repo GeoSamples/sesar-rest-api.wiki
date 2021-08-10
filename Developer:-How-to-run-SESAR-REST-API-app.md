@@ -19,6 +19,9 @@ cd where_the_sesar_rest_api_source_code_directory
 ls docker-compose.yml  --> make sure this file exists
 docker-compose up
 ```
+
+If you are using **Windows OS**, you will need to **change the $PWD within the docker-compose.yml** to the sesar-rest-api directory or your preferred volume location
+
 ### Run it in a standalone tomcat server
 
 assume tomcat is installed on $TOMCAT_DIR
