@@ -31,16 +31,16 @@ Add the following to this file
 spring.datasource.url= jdbc:postgresql://dbserver-name:db-port/db-name
 spring.datasource.username=login
 spring.datasource.password=password
-```
-Replace the database information and credentials in the above file.
-
 # JPA settings
 spring.jpa.hibernate.ddl-auto=validate
 spring.jpa.properties.hibernate.jdbc.lob.non_contextual_creation=true
 spring.jpa.properties.hibernate.enable_lazy_load_no_trans=true
 
 ````
+Replace the database information and credentials in the above file.
+
 Refresh the 'sesar-rest-api' project in 'Package Explorer'. You will see the application.properties .
+
 ![application.properties](https://github.com/earthchem/sesar-rest-api/blob/master/images/application-properties.png)
 
 Login to Lamont VPN because the program will connect to the SESAR database located at the Lamont database server.
