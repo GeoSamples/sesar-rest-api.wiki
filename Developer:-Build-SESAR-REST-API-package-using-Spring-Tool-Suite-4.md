@@ -44,8 +44,8 @@ Refresh the 'sesar-rest-api' project in 'Package Explorer'. You will see the app
 ![application.properties](https://github.com/earthchem/sesar-rest-api/blob/master/images/application-properties.png)
 
 Login to Lamont VPN because the program will connect to the SESAR database located at the Lamont database server.
- 
-Click 'maven install' to build the whole package including the container. See the image below.
+Start the Docker Engine on the build machine. It will be used to build the docker image.  
+Click 'maven install' to build the whole package including the container. See the image below. 'maven install' will build sesar-rest-api.version.war file and earthchemdocker/sesar-rest-api:version docker image.
 
 ![maven install](https://github.com/earthchem/sesar-rest-api/blob/master/images/maven-install.png)
 
