@@ -1,3 +1,8 @@
+### Preparation: 
+1. You should have downloaded the sesar-rest-api source code. [See Here](https://github.com/earthchem/sesar-rest-api/wiki/Developer:-How-to-check-out-SESAR-REST-API-repo-using-git-ssh).
+1. You should have installed Docker Engine.
+1. You should have VPN installed.
+
 ### Install Spring Tool Suite 4 on your local machine.
 
 See the link below below to download and install the STS4. I had Spring Tool Suite version: 4.8.1.RELEASE. installed.
