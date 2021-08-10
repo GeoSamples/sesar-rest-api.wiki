@@ -29,4 +29,3 @@ cd $TOMCAT_DIR/bin
 ./startup.sh
 ```
 ## Check the SESAR REST API Swagger Documentation at http://localhost:8080/swagger-ui.html
-
