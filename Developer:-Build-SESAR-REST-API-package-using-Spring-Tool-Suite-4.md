@@ -43,6 +43,8 @@ spring.jpa.properties.hibernate.enable_lazy_load_no_trans=true
 Refresh the 'sesar-rest-api' project in 'Package Explorer'. You will see the application.properties .
 ![application.properties](https://github.com/earthchem/sesar-rest-api/blob/master/images/application-properties.png)
 
+Login to Lamont VPN because the program will connect to the SESAR database located at the Lamont database server.
+ 
 Click 'maven install' to build the whole package including the container. See the image below.
 
 ![maven install](https://github.com/earthchem/sesar-rest-api/blob/master/images/maven-install.png)
