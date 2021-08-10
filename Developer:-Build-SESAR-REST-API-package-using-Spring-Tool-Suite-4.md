@@ -49,6 +49,13 @@ Click 'maven install' to build the whole package including the container. See th
 
 ![maven install](https://github.com/earthchem/sesar-rest-api/blob/master/images/maven-install.png)
 
+If you receive the following error: 
+
+`Caused by: com.spotify.docker.client.exceptions.DockerException: java.util.concurrent.ExecutionException: com.spotify.docker.client.shaded.javax.ws.rs.ProcessingException: com.spotify.docker.client.shaded.org.apache.http.conn.HttpHostConnectException: Connect to localhost:2375 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused: no further information`
+
+You need to check the **Expose daemon on tcp://localhost:2375 without TLS** option in Docker Engine
+![](https://github.com/earthchem/sesar-rest-api/blob/master/images/DockerEngineTLSOption.png)
+
 From the console window, you will see it built successfully.
 
 ![build success](https://github.com/earthchem/sesar-rest-api/blob/master/images/build-success.png)
