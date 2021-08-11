@@ -1,35 +1,42 @@
 ### Preparation
-* Build the sesar-rest-api package. [See Here](https://github.com/earthchem/sesar-rest-api/wiki/Developer:-Build-SESAR-REST-API-package-using-Spring-Tool-Suite-4).
-* Check newly built sesar-rest-api on local machine. [See Here](https://github.com/earthchem/sesar-rest-api/wiki/Developer:-How-to-run-SESAR-REST-API-app)
+* Build the sesar-rest-api-sesardev package. [See Here and pay attention to the following notes before your build](https://github.com/earthchem/sesar-rest-api/wiki/Developer:-Build-SESAR-REST-API-package-using-Spring-Tool-Suite-4).
+
+**Notes:**
+1. ` you need to change the database configuration to connect to sesardb_dev in application.properties file`
+1.  `You need to update image name in pom.xml, docker-compose.yml file to use sesar-rest-api-sesardev`
+1.  `You need to update the version in pom.xml and SwaggerConfig.java file`
+* Test newly built sesar-rest-api-sesardev on local machine. [See Here](https://github.com/earthchem/sesar-rest-api/wiki/Developer:-How-to-run-SESAR-REST-API-app)
 ### Deploy as Docker container
-* Upload the docker image Docker Hub
+* Set up upload permission for Docker Hub earthchemrepo account.
+* Upload the docker image Docker Hub from your local machine
   ~~~ 
   docker login
-  docker push  earthchemrepo/sesar-rest-api:version_num
+  docker push  earthchemrepo/sesar-rest-api-sesardev:version_num
   ~~~
 * Deploy the docker image as container on test Docker server
   * Login to your Test Docker Engine Server and do the following
   ~~~
   ssh username@docker_engine_server_name
+  sudo -i
   docker login
-  docker pull earthchemrepo/sesar-rest-api:version_num
+  docker pull earthchemrepo/sesar-rest-api-sesardev:version_num
   ~~~
-  * Create a docker-compose file as following and name it as 'docker-compose.sesar-rest-api.yml'
+  * Create a docker-compose file as following and name it as 'docker-compose.sesardev.yml'
   ~~~
   version: '3'
   services:
     sesar:
-      image: earthchemrepo/sesar-rest-api:0.0.2
-      container_name: sesar_api_0.0.2
+      image: earthchemrepo/sesar-rest-api-sesardev:1.0.0
+      container_name: sesar-rest-api-1.0.0
       ports:
-       - "8080:8080"
+       - "8082:8080"
       volumes:
        - $PWD:/tmp
   ~~~
-  The container will run on port 8080 and it binds to internal container port 8080.
+  The container will run on port 8082 and it binds to internal container port 8080.
   * Run the following command
   ~~~
-  docker-compose -f docker-compose.sesar-rest-api.yml up &
+  docker-compose -f docker-compose.sesardev.yml up &
   ~~~
 ### Check the swagger documentation for the REST API below.
-  * http://yourdomain:8080/swagger-ui.html
+  * http://yourdomain:8082/swagger-ui.html
