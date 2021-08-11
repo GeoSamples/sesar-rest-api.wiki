@@ -21,7 +21,7 @@
   docker login
   docker pull earthchemrepo/sesar-rest-api-sesardev:version_num
   ~~~
-  * Create a docker-compose file as following and name it as 'docker-compose.sesardev.yml'
+  * Create a docker-compose file as following and name it as 'docker-compose-sesardev.yml'
   ~~~
   version: '3'
   services:
@@ -36,7 +36,7 @@
   The container will run on port 8082 and it binds to internal container port 8080.
   * Run the following command
   ~~~
-  docker-compose -f docker-compose.sesardev.yml up &
+  docker-compose -f docker-compose-sesardev.yml up &
   ~~~
 ### Check the swagger documentation for the REST API below.
   * http://yourdomain:8082/swagger-ui.html
