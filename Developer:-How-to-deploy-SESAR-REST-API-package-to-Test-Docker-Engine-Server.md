@@ -33,6 +33,12 @@
       volumes:
        - $PWD:/tmp
   ~~~
+  Check to see if any container is running on port 8082. If yes, kill it and rm it.
+  ```
+  docker ps -a
+  docker stop container-name
+  docker rm container-name
+  ```
   The container will run on port 8082 and it binds to internal container port 8080.
   * Run the following command
   ~~~
@@ -40,3 +46,6 @@
   ~~~
 ### Check the swagger documentation for the REST API below.
   * http://yourdomain:8082/swagger-ui.html
+  * Pay attention to the version of API
+  * Check the newly implemented APIs.
+  
