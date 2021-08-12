@@ -56,6 +56,13 @@
   1. ` Change the database configuration to connect to the production sesardb in application.properties file`
   1. `Update project name in pom.xml and docker-compose.yml file to 'sesar-rest-api'`
   * Build the sesar-rest-api package.
+* Check in the source code to Github sesar-rest-api repo
+```
+git add pom.xml docker-compose.yml
+git add ...
+git commit -m "Some message here"
+git push origin master
+```
 * Push the earthchemdocker/sesar-rest-api:version_num to the Docker Hub
-* Create a new release on Github
-* Write release notes on Github
+* Create a new release on Github with the current version
+* Write release notes on Github for the current version
