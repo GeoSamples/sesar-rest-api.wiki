@@ -48,4 +48,14 @@
   * http://yourdomain:8082/swagger-ui.html
   * Pay attention to the version of API
   * Check the newly implemented APIs.
-  
+### Deploy the production version
+* Notify the data curator to test the test API
+* After the data curator confirms it passing the tests, it is ready to build the production version. If it failed tests, the developer needs to fix the issues and deploy a test version again.
+* Build the production version
+  **Notes:**
+  1. ` Change the database configuration to connect to the production sesardb in application.properties file`
+  1. `Update project name in pom.xml and docker-compose.yml file to 'sesar-rest-api'`
+  * Build the sesar-rest-api package.
+* Push the earthchemdocker/sesar-rest-api:version_num to the Docker Hub
+* Create a new release on Github
+* Write release notes on Github
