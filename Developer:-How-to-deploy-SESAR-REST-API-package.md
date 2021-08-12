@@ -66,3 +66,4 @@ git push origin master
 * Push the earthchemdocker/sesar-rest-api:version_num to the Docker Hub
 * Create a new release on Github with the current version
 * Write release notes on Github for the current version
+* Notifiy the system admin to deploy the image to the production docker sever.
